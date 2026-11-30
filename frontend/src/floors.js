@@ -1,4 +1,5 @@
 export const FLOORS = ["Andar 1", "Andar 2", "Andar 3"];
+export const FLOOR_PLAN_RATIO = 3 / 2;
 
 // Compatibilidade visual; os registros existentes não são alterados no banco.
 export function normalizeFloor(value) {

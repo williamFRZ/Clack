@@ -101,7 +101,11 @@ Durante a confirmação da troca de responsável, acende o vermelho no primeiro 
 
 O painel tem seleção fixa de Andar 1, Andar 2 e Andar 3, com as plantas estilizadas em paisagem e salas filtradas. Cadastros antigos chamados Térreo aparecem no Andar 1, sem alteração automática no banco. A interface está disponível em português e espanhol do Uruguai: use **Idioma** no canto superior direito da tela de entrada ou do painel. A escolha fica salva naquele navegador.
 
-As plantas técnicas originais permanecem em `frontend/src/assets/plantas/originais/`, fora do build. O visualizador usa zoom de 100% a 300% e permite abrir a imagem completa.
+O visualizador usa a mesma planta clara nos dois temas, com zoom de 100% a 300%.
+É possível abrir a imagem completa para ler os nomes dos ambientes menores.
+As posições já salvas usam percentuais da imagem. Se um ícone precisar de ajuste
+depois da troca da planta, abra **Posicionar salas** e arraste-o até o ambiente.
+As plantas técnicas originais ficam em `frontend/src/assets/plantas/originais/`.
 
 ### Marcadores e dados de uso
 

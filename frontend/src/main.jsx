@@ -20,7 +20,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import "./style.css";
-import { FLOORS, normalizeFloor, floorImage } from "./floors";
+import { FLOORS, FLOOR_PLAN_RATIO, normalizeFloor, floorImage } from "./floors";
 import { ROOM_STATUSES, roomStatus, roomUsage, hasMapPosition, markerPosition, relativePosition } from "./room-status";
 let csrf = "";
 async function api(action, body) {
@@ -1299,7 +1299,7 @@ function FloorPlan({ floor, rooms = [], canEdit = false, save, onSelect }) {
   const [dragPosition, setDragPosition] = useState(null);
   const stageRef = useRef(null);
   const dragRef = useRef(null);
-  const [imageRatio, setImageRatio] = useState(1491 / 1055);
+  const [imageRatio, setImageRatio] = useState(FLOOR_PLAN_RATIO);
   const [portrait, setPortrait] = useState(false);
   const [fitWidth, setFitWidth] = useState(0);
   const viewport = useRef(null);
@@ -1832,8 +1832,8 @@ function Card({ value, data, save, report, close, askConfirmation }) {
 }
 function RoomPositionPicker({ floor, position, onPosition }) {
   const { t } = useLanguage();
-  const [ratio, setRatio] = useState(1491 / 1055);
-  const [portrait, setPortrait] = useState(true);
+  const [ratio, setRatio] = useState(FLOOR_PLAN_RATIO);
+  const [portrait, setPortrait] = useState(false);
   const [failed, setFailed] = useState(false);
   const [zoom, setZoom] = useState(1);
   const src = floorImage(floor);

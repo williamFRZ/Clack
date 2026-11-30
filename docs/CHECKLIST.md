@@ -44,6 +44,7 @@
 - [x] Painel React, tema claro/escuro persistente e seleção dos três andares.
 - [x] Plantas estilizadas dos três andares integradas em orientação horizontal, com zoom e abertura da imagem completa.
 - [x] Plantas com fundo externo transparente e sem os textos dos andares na imagem.
+- [x] Atualizar os três andares com uma planta clara por piso, contorno branco e banheiros identificados pela entrada. Identificar a cozinha e a sala de limpeza no Andar 1. Conferidos os dois temas, o zoom e o posicionamento no navegador com dados de teste.
 - [x] Indicadores na ordem Disponível → Em uso → Em uso pela TI → Em uso pela limpeza, preservando as cores.
 - [x] Portas verde/amarelo/laranja/vermelho, consulta por mouse/teclado/toque de responsável, matrícula e início de uso.
 - [x] Posicionamento por clique, coordenadas percentuais e indicação explícita de pontos provisórios.
